@@ -17,7 +17,7 @@ elif computer == 2:
 elif computer == 3:
     escolha = "Tesoura"
 
-# EXIBINDO RESULTADO COM CORES:
+# EXIBINDO RESULTADO COM CORES::
 if perda:
     print(f"{player} X {escolha} \n \033[1;31mVOCÊ PERDEU!\033[m")
 elif empate:
